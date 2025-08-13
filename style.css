@@ -1,0 +1,264 @@
+#nav{
+    background-color: #080018 !important;
+    height: 15vh;
+    position: fixed;
+    width: 99vw;
+   
+}
+
+#nav-options{
+    color: white !important;
+}
+#herosection{
+    height: 120vh;
+    background: white;
+    color: aqua;
+background: radial-gradient(circle, rgba(2, 0, 36, 1) 0%, rgba(9, 52, 121, 1) 54%, rgba(4, 15, 18, 1) 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+}
+#hero-info{
+    border: 2px solid white;
+    height: 60%;
+    width: 35vw;
+    color: white;
+    font-weight: 10%;
+    background-color: #080018;
+}
+#hero-info h3 img{
+    background-color: white;
+    color: white;
+}
+#hero-img{
+    height: 70%;
+    width: 20vw;
+    border: 1px double #11d16b;
+    padding: 10px;
+    border-radius: 15px;
+    color: aqua;
+}
+.box{
+    height: 25%;
+    width: 8%;
+    background-color:blue;
+    color:rgb(0, 0, 0);
+  margin: auto;
+}
+li{
+    list-style:outside
+}
+#workinfo{
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    font-weight: lighter;
+}
+#work{
+    height: 150vh;
+    width: 80vw;
+   
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    margin-top: 20px;
+}
+.workboxes{
+    height: 70vh;
+    width: 35vw;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+}
+.childbox1{
+    border-radius: 10px solid red ;
+    height: 10%;
+    width: 30%;
+    color: blue;
+    gap: 10%;
+}
+.workbox1{
+    height: 50%;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10%;
+}
+.workbox2{
+     height: 50%;
+   
+    width: 90%;
+    margin-left: 10%;
+    background-image: url(https://framerusercontent.com/images/soq5CIh9TE9lcf9LKgKSHjTI.png?scale-down-to=1024);
+    background-position:center;
+    background-size: contain;
+}
+.workbox1 h1{
+    font-size: 50px;
+    
+     color: white;
+      font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.workbox1 h3{
+    font-size: 35px;
+    color: #a5a0ac;
+    font-weight: normal;
+}
+.workbox2:hover{
+    height: 55%;
+    width: 98%;
+}
+.workbox3 h1{
+    font-size: 50px;
+    
+     color: #3a3340;
+      font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.workbox3 h3{
+    font-size: 35px;
+    color: #a5a0ac;
+    font-weight: normal;
+}
+.workbox3:hover{
+    height: 55%;
+    width: 98%;
+}
+.workbox4{
+     height:50%;
+    width: 90%;
+    margin-left: 10%;
+    background-image: url(https://framerusercontent.com/images/A63ZDB05OYd6QO0ymXgMzW0Lqs.png);
+    background-position:center;
+    background-size:cover;
+}
+.workbox5 h3{
+    font-size: 35px;
+    color: #a5a0ac;
+    font-weight: normal;
+}
+.workbox5:hover{
+    height: 55%;
+    width: 98%;
+}
+.workbox5 h1{
+    font-size: 50px;
+    
+     color: #3a3340;
+      font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.workbox5 h3{
+    font-size: 35px;
+    color: #a5a0ac;
+    font-weight: normal;
+}
+
+.workbox5:hover{
+    height: 55%;
+    width: 98%;
+}
+.workbox6{
+     height:50%;
+    width: 90%;
+    margin-left: 10%;
+    background-image: url(https://framerusercontent.com/images/pHmSAJW0asOpiyamFiE4Pj1fRxg.png);
+    background-position:center;
+    background-size:cover;
+}
+.workbox7 h3{
+    font-size: 35px;
+    color: #a5a0ac;
+    font-weight: normal;
+}
+.workbox7:hover{
+    height: 55%;
+    width: 98%;
+}
+.workbox7 h1{
+    font-size: 50px;
+    
+     color: #3a3340;
+      font-family: "Quicksand", sans-serif;
+  
+  font-weight: 600;
+  font-style: normal;
+}
+
+.workbox7 h3{
+    font-size: 35px;
+    color: #a5a0ac;
+    font-weight: normal;
+}
+.workbox7:hover{
+    height: 55%;
+    width: 98%;
+}
+.workbox8{
+     height:50%;
+    width: 90%;
+    margin-left: 10%;
+    background-image: url(https://framerusercontent.com/images/OowFqVIUcN1lNCowX7yulVPAJRo.png);
+    background-position:center;
+    background-size:cover;
+}
+#testimonials{
+    height: 120vh;
+    margin: auto;
+    width: 80vw;
+    
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 15px;
+}
+.ts{
+    
+    background-color: #1a1032;
+    border-radius: 10px;
+  color: white;
+   
+}
+.ts1{
+    grid-row-start: 1;
+    grid-row-end:3;
+}
+.ts3{
+     grid-row-start: 1;
+    grid-row-end:3;
+    grid-column-start: 3;
+    grid-column-end: 4;
+}
+.ts5{
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end:3
+}
+#conatainer{
+    height: 50%;
+    width: 50%;
+    background-color: #38be0f;
+    c;
+}
+
+#bigbox{
+   height: 60vh;
+   width:  100vw;
+   background-color: #a5a0ac;
+   color: white;
+   padding-top: 10vh;
+   padding-left: 20vh;
+}
+#smallbox{
+    height: 10vh;
+    width: 200vw;
+    background-color:green;
+    color: white;
+}
+  
